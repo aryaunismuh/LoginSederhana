@@ -1,0 +1,14 @@
+{
+    "users": [
+        {
+            "username": "ARYA29",
+            "algorithm": "MD5",
+            "password_hash": "cb4fd84b98de8968dca0f5af949567c2"
+        },
+        {
+            "username": "RADIT",
+            "algorithm": "SHA-256",
+            "password_hash": "02b917be0a6f60a00c627508b66ab84754fa1eda0914efec341667d0ac712724"
+        }
+    ]
+}
